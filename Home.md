@@ -1,1 +1,1 @@
-Welcome to the prba wiki!
+Welcome to the PRB app wiki!  This is the home of the Portfolio Re Balancing App, a tool that helps you decide when and what to buy and sell (among your existing holdings, this is not a crystal ball!) to keep your portfolio on target.  This is truly a set it and forget it (until you are alertet to the need to make a change that is) approach to passive, long term investment management.

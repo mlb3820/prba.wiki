@@ -4,7 +4,7 @@ The key feature of the this app the differentiates it from the vast majority of 
 
 For instance, the user might use the Permanent Portfolio (PP) which allocates holdings amount 4 asset classes, stocks, long term bonds, cash (or short term bonds) and gold.  Each asset class has a target allocation of 25% of the total portfolio.  Each asset class has upper and lower thresholds around the target allocation percentage for purposes of know when the class has increased or dropped in price.  When a threshold is breached, the user knows it is time to rebalance the portfolio. They know it is time to sell a portion of their holdings in asset classes that have exceed 25% and buy more in asset classes that are below 25%.  The PP uses 35% for the upper threshold and 15% for the lower.
 
-Each portfolio can have its own mix of asset classes and target bands.
+Each portfolio can have its own mix of asset classes and target %ages which must total 100%.
 
 When creating a portfolio, the user can create from a new portfolio from set of per common predefined portfolio asset allocations. Or they can create a portfolio from scratch.
 

@@ -1,4 +1,0 @@
-This idea was conceived originally as a means of simplifying the when and how of re-balancing my investment portfolio.  I happen to be using the Permanent Portfolio approach to low cost passive investing, to manage the funds I cannot afford to lose.  By passive investing I mean this is not a day trader approach.  The only active trading that occurs is on an annual or as needed basis, when the investment bands are breached which indicate when it is time to sell and buy asset classes.  At those times I want this app to do the math for me, telling me which investments and how many shares to sell, plus which investments and how many shares to buy in order to bring the portfolio back into balance. 
-
-If the defined bands are breached, the app will send me an email alert containing the changes to make.  Otherwise I will simply open the app annually (on my birthday) and request the re-balance notice manually.
-
